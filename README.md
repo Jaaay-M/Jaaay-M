@@ -21,7 +21,7 @@ I'm training a lightweight TensorFlow model to recognise vehicles in real time o
 
 ### Projects
 - **[Door Alarm System](https://github.com/Jaaay-M/alarm-system)**: two ESP32s, an ultrasonic sensor and a web dashboard (C++)
-- **[Graphene Trace](https://github.com/Jaaay-M/Graphene_Trace_ARU)**: group web app with patient and doctor pages (C#)
+- **[Graphene Trace](https://github.com/Jaaay-M/Graphene_Trace_ARU)**: group web app that monitors pressure sensor data for wheelchair users (C#, ASP.NET MVC, MySQL)
 - **[Car Dealership](https://github.com/Jaaay-M/Car_Dealership)**: console app for managing stock, sales and customer reviews (C)
 
 ### Skills
