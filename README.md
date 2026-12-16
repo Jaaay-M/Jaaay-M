@@ -15,6 +15,10 @@ A system to help cyclists stay aware of the traffic behind them. It uses two mic
 I'm training a lightweight TensorFlow model to recognise vehicles in real time on the device. I'll then test the system's speed, accuracy and power use on the road in Cambridge.
 
 **Built with:** C, Python, TensorFlow, ESP-IDF, ESP-NOW
+
+### Experience
+**Hensoldt UK**, embedded software (June 2023): developed a radar connection status feature using C and HTML, working alongside embedded software and systems engineers.
+
 ### Projects
 - **[Door Alarm System](https://github.com/Jaaay-M/alarm-system)**: two ESP32s, an ultrasonic sensor and a web dashboard (C++)
 - **[Graphene Trace](https://github.com/Jaaay-M/Graphene_Trace_ARU)**: group web app with patient and doctor pages (C#)
