@@ -9,7 +9,7 @@ It started with an LED advent calendar I made when I was 12, using a Raspberry P
 
 A system to help cyclists stay aware of the traffic behind them. It uses two microcontrollers that communicate wirelessly over ESP-NOW:
 
-- **Rear unit:** an ESP32-P4 with a camera module and TF-Luna LiDAR sensor under the seat, to identify vehicles and measure how far away they are
+- **Rear unit:** an ESP32-P4 with a camera module and TF-Luna LiDAR sensor under the seat, to identify vehicles and measure how far away they are, with an ESP32-C6 handling wireless
 - **Handlebar unit:** an ESP32-C3 with an OLED display, to show the rider what's behind them
 
 I'm training a lightweight TensorFlow model to recognise vehicles in real time on the device. I'll then test the system's speed, accuracy and power use on the road in Cambridge.
