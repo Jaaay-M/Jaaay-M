@@ -17,8 +17,7 @@ I'm training a lightweight TensorFlow model to recognise vehicles in real time o
 **Built with:** C, Python, TensorFlow, ESP-IDF, ESP-NOW
 
 ### Experience
-**Hensoldt UK**, embedded software (June 2023): developed a radar connection status feature using C and HTML, working alongside embedded software and systems engineers.
-
+**Hensoldt UK**, embedded software work experience (June 2023): developed a radar connection status feature using C and HTML, working alongside embedded software and systems engineers.
 ### Projects
 - **[Door Alarm System](https://github.com/Jaaay-M/alarm-system)**: two ESP32s, an ultrasonic sensor and a web dashboard (C++)
 - **[Graphene Trace](https://github.com/Jaaay-M/Graphene_Trace_ARU)**: group web app that monitors pressure sensor data for wheelchair users (C#, ASP.NET MVC, MySQL)
